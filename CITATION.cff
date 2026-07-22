@@ -5,10 +5,10 @@ type: software
 version: 1.0.0
 date-released: 2026-07-22
 authors:
-  - family-names: "[replace with family name]"
-    given-names: "[replace with given names]"
+  - family-names: "Zhang"
+    given-names: "Ye"
 license: MIT
-repository-code: "https://github.com/[replace-owner]/[replace-repository]"
+repository-code: "https://github.com/Salvation-Zhang/GI-aGVHD-vascular-program"
 keywords:
   - graft-versus-host disease
   - spatial transcriptomics
