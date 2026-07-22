@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+.env
+data/raw/
+downloaded_project_data/
+external_validation_*/
+*.h5ad
+*.h5
+*.hdf5
+*.dcc
+*.DCC
+results/*
+!results/.gitkeep
