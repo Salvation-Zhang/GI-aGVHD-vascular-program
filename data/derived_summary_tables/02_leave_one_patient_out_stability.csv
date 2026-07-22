@@ -1,0 +1,21 @@
+path_edge,omitted_patient,retained_patient_n,lopo_mean_rho,positive_retained_patient_n,exact_one_sided_p
+endothelial activation -> coagulation,C159,4,0.3029426420618043,4,0.0625
+endothelial activation -> coagulation,C162,4,0.3087930234742129,4,0.0625
+endothelial activation -> coagulation,C179,4,0.27753781286022705,4,0.0625
+endothelial activation -> coagulation,C98,4,0.27143516864017525,4,0.0625
+endothelial activation -> coagulation,ND001,4,0.3034020232308564,4,0.0625
+endothelial activation -> leukocyte adhesion,C159,4,0.26347998786730087,4,0.0625
+endothelial activation -> leukocyte adhesion,C162,4,0.2509749888149208,4,0.0625
+endothelial activation -> leukocyte adhesion,C179,4,0.26277204364033035,4,0.0625
+endothelial activation -> leukocyte adhesion,C98,4,0.2717528315964396,4,0.0625
+endothelial activation -> leukocyte adhesion,ND001,4,0.2821070082978192,4,0.0625
+endothelial activation -> ECM/fibrosis,C159,4,0.15851984796232116,4,0.0625
+endothelial activation -> ECM/fibrosis,C162,4,0.16744235453888406,4,0.0625
+endothelial activation -> ECM/fibrosis,C179,4,0.13989588322186833,4,0.0625
+endothelial activation -> ECM/fibrosis,C98,4,0.14747911837232736,4,0.0625
+endothelial activation -> ECM/fibrosis,ND001,4,0.1567667501705231,4,0.0625
+endothelial activation -> complement,C159,4,0.10182569863836859,4,0.0625
+endothelial activation -> complement,C162,4,0.10558405938512382,4,0.0625
+endothelial activation -> complement,C179,4,0.08734109714422486,4,0.0625
+endothelial activation -> complement,C98,4,0.08957231341263004,4,0.0625
+endothelial activation -> complement,ND001,4,0.10095789757167367,4,0.0625

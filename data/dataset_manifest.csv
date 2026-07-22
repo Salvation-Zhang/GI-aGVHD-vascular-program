@@ -1,0 +1,6 @@
+dataset,repository,accession,role,redistributed,expected_relative_path,notes
+Primary spatial cohort,GEO,GSE307215,Primary spatial analysis,no,downloaded_project_data/GSE307215/GSE307215_adata_integrate.h5ad,Obtain from GEO and verify repository terms
+Bulk validation cohort 1,GEO,GSE134662,External bulk validation,no,external_validation_GSE134662/,Expression and phenotype files required
+Bulk validation cohort 2,GEO,GSE215068,External bulk validation,no,external_validation_GSE215068/,Expression and phenotype files required
+T-cell and TCR cohort,GEO,GSE318630,Contextual immune analysis,no,external_validation_GSE318630/,Not used as endothelial expression replication
+Published lower-GI GeoMx cohort,Publication supplement,See associated Blood 2023 article,Validation feasibility only,no,not_applicable,AOI count-level data were unavailable

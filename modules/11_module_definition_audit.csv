@@ -1,0 +1,16 @@
+module,defined_gene_n,matched_gene_n,missing_gene_n,missing_genes,module_version
+Angiogenesis,11,10,1,ANGPT2,ENDO_LOCK_2026-07-19_v1
+Apoptosis,11,11,0,,ENDO_LOCK_2026-07-19_v1
+Coagulation_thrombosis,10,10,0,,ENDO_LOCK_2026-07-19_v1
+Complement,11,9,2,C4A;CD59,ENDO_LOCK_2026-07-19_v1
+ECM_fibrosis,12,12,0,,ENDO_LOCK_2026-07-19_v1
+Endothelial_activation,10,9,1,ANGPT2,ENDO_LOCK_2026-07-19_v1
+Endothelial_identity,10,10,0,,ENDO_LOCK_2026-07-19_v1
+Hypoxia,10,8,2,LDHA;BNIP3,ENDO_LOCK_2026-07-19_v1
+IFN_II_response,12,10,2,HLA-DRA;HLA-DRB1,ENDO_LOCK_2026-07-19_v1
+IFN_I_response,14,14,0,,ENDO_LOCK_2026-07-19_v1
+Leukocyte_adhesion_trafficking,11,11,0,,ENDO_LOCK_2026-07-19_v1
+MHC_II_antigen_presentation,8,2,6,HLA-DRA;HLA-DRB1;HLA-DPA1;HLA-DPB1;HLA-DQA1;HLA-DQB1,ENDO_LOCK_2026-07-19_v1
+MHC_I_antigen_presentation,9,6,3,HLA-A;HLA-B;HLA-C,ENDO_LOCK_2026-07-19_v1
+Oxidative_stress,11,9,2,GPX1;TXN,ENDO_LOCK_2026-07-19_v1
+TNF_NFKB,12,12,0,,ENDO_LOCK_2026-07-19_v1

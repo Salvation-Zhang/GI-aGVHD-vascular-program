@@ -1,0 +1,14 @@
+module_a,module_b,module_a_gene_n,module_b_gene_n,shared_gene_n,jaccard,shared_genes
+Angiogenesis,Endothelial_activation,11,10,1,0.05,ANGPT2
+Angiogenesis,Endothelial_identity,11,10,1,0.05,KDR
+Angiogenesis,Hypoxia,11,10,1,0.05,VEGFA
+Coagulation_thrombosis,Endothelial_activation,10,10,2,0.1111111111111111,THBD;VWF
+Coagulation_thrombosis,Endothelial_identity,10,10,1,0.05263157894736842,VWF
+Endothelial_activation,Endothelial_identity,10,10,2,0.1111111111111111,ACKR1;VWF
+Endothelial_activation,Leukocyte_adhesion_trafficking,10,11,5,0.3125,ACKR1;ICAM1;SELE;SELP;VCAM1
+Endothelial_activation,TNF_NFKB,10,12,2,0.1,ICAM1;VCAM1
+Endothelial_identity,Leukocyte_adhesion_trafficking,10,11,1,0.05,ACKR1
+IFN_II_response,Leukocyte_adhesion_trafficking,12,11,2,0.09523809523809523,CXCL10;CXCL9
+IFN_II_response,MHC_II_antigen_presentation,12,8,2,0.1111111111111111,HLA-DRA;HLA-DRB1
+IFN_II_response,MHC_I_antigen_presentation,12,9,2,0.10526315789473684,PSMB9;TAP1
+Leukocyte_adhesion_trafficking,TNF_NFKB,11,12,4,0.21052631578947367,CCL2;CXCL8;ICAM1;VCAM1

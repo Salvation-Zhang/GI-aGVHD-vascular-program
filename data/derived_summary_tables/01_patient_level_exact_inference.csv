@@ -1,0 +1,5 @@
+path_edge,patient_n,patient_mean_rho,patient_median_rho,positive_patient_n,exact_one_sided_p,bh_fdr_four_edges
+endothelial activation -> coagulation,5,0.2928221340534552,0.2523401020200587,5,0.03125,0.03125
+endothelial activation -> leukocyte adhesion,5,0.26621737204336215,0.2771669087476074,5,0.03125,0.03125
+endothelial activation -> ECM/fibrosis,5,0.15402079085318482,0.1430369535838316,5,0.03125,0.03125
+endothelial activation -> complement,5,0.0970562132304042,0.0814494758653263,5,0.03125,0.03125
